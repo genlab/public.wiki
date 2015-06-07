@@ -12,6 +12,20 @@ Create 4 directories under your project directory:
 ```20140930-parse_pfam_files``` or ```01-parse_pfam_files```.
 4. ```doc```: If you are using ```knitr```, put ```.Rmd``` file here. You can also use a simple text file here that describes contains the note of the project.
 
+## Optional directories
+Depending on the project, you might have two more directories: ```figs``` and ```tables```. You should do a symbolic link to all figures and tables that will go to the final report in these directories. Each figures should be generated using separate scripts. 
+
+# Special consideration for R project
+
+## RMD Files
+The primary means for writing your documentation for the project should be a single .RMD file for the whole project. This file should be present in the ```doc``` directory of the project. Your RMD files should have the following sections structure:
+
+1. List of tables: Should contain a single table containing the following columns: "Filename", "Location", "Description".
+2. List of scripts: Should contain a single table of all the scripts used in the project. The table columns are "Scriptname", "location", "Description", "Input", "Output".
+2. 
+
+
+
 # Driver scripts
 Whenever you are running a software, never use command line arguments directly. Always use a ```bash``` script or a ```makefile``` for running your software. This becomes a permanent record of how you ran a particular command. Each subdirectory of the ```result``` directory should contain this script. If you are using bash script then name this driver script as ```run.sh```. If you are using ```make``` then simple call it a ```Makefile```.
 
