@@ -1,6 +1,6 @@
 We use Git and Github extensively in our projects. You need to be very comfortable in using Git to work efficiently. 
 
-# Github directory layout
+# Github/Git workflow
 
 1. Each project starts with a private repository with two mandetory branches: "master" and "staging". 
 1. Each task on the project is first entered as a gihub issue with the date like this "20151011-create the data file". Github automatically assigns an issue number to the issue.
