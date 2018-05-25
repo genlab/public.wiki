@@ -2,8 +2,8 @@ We use Git and Github extensively in our projects. You need to be very comfortab
 
 # Github/Git workflow
 
-1. Each project starts with a private repository with two mandetory branches: "master" and "staging". 
-1. Each task on the project is first entered as a gihub issue with the date like this "20151011-create the data file". Github automatically assigns an issue number to the issue.
+1. Each project starts with a private repository with two mandatory branches: "master" and "dev". 
+1. Each task on the project is first entered as a github issue with the date like this "20151011-create the data file". Github automatically assigns an issue number to the issue.
 1. You should now clone the repository and checkout the "master" branch
 
         git clone project
